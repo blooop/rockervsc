@@ -6,7 +6,7 @@ description = "A rocker wrapper for launching and attaching vscode to a rocker c
 readme = "README.md"
 license = "MIT"
 
-dependencies = ["rockerc[extensions]==0.7.1"]
+dependencies = ["rockerc[extensions]==0.19.0"]
 
 [project.urls]
 Source = "https://github.com/blooop/rockervsc"
@@ -36,7 +36,7 @@ rockervsc = { path = ".", editable = true }
 
 [project.optional-dependencies]
 test = [
-  "black>=23,<=25.1.0",
+  "black>=23,<=26.12.0",
   "pylint>=3.2.5,<=4.0.2",
   "pytest-cov>=4.1,<=7.0.0",
   "pytest>=7.4,<=8.4.2",
